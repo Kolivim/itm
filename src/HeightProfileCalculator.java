@@ -36,7 +36,7 @@ public class HeightProfileCalculator {
 
         try {
 
-            imageB = ImageIO.read(new File("E:\\work\\test\\2025\\12\\16\\map\\111.tif"));
+            imageB = ImageIO.read(new File("E:\\work\\test\\2025\\12\\16\\map\\111.tif"));  /* ImageIO.read(new File("./out.tif")); */
             raster = imageB.getData();
 
             minX = raster.getMinX();
