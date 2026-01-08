@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="bibl">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../bibl" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../../bibl" recursive="false" />
+  </library>
+</component>
